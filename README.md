@@ -165,7 +165,7 @@ Both the main website and Privacy Policy support language switching.
 
 The project is designed for deployment on Vercel.
 
-Live deployment URL: To be added after deployment.
+https://huurbaken-virid.vercel.app/
 
 ## Project Purpose
 
