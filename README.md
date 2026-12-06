@@ -6,7 +6,7 @@ A modern, bilingual website for Huurbaken, a fictional German real estate compan
 
 ## Live Demo
 
-- Website: Coming soon
+- Website: https://huurbaken-virid.vercel.app/
 - GitHub: https://github.com/Fatema-Akther/huurbaken
 
 ## Project Overview
