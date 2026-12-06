@@ -1,36 +1,180 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Huurbaken — Real Estate Property Acquisition Website
+
+A modern, bilingual website for Huurbaken, a fictional German real estate company that purchases rented residential properties directly from property owners.
+
+**Built as part of the Senior Web Developer — AI-Native Builder 24-Hour Build Challenge at Marstark.**
+
+## Live Demo
+
+- Website: Coming soon
+- GitHub: https://github.com/Fatema-Akther/huurbaken
+
+## Project Overview
+
+Huurbaken provides property owners with a straightforward and transparent way to explore selling their rented properties.
+
+The primary goal is to generate property inquiries through a user-friendly contact form.
+
+## Features
+
+- Bilingual website: English and Dutch
+- Interactive language switching
+- Responsive design for mobile, tablet and desktop
+- Modern real estate landing page
+- Property inquiry contact form
+- Form validation and submission feedback
+- Formspree integration for inquiry submissions
+- Privacy Policy page in English and Dutch
+- SEO metadata
+- Custom SVG brand logo and favicon
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | React framework |
+| React | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling |
+| Lucide React | Icons |
+| Formspree | Contact form submissions |
+| Vercel | Deployment |
+
+## Project Structure
+
+```text
+huurbaken/
+├── app/
+│   ├── page.tsx
+│   ├── layout.tsx
+│   ├── globals.css
+│   ├── icon.svg
+│   └── privacy-policy/
+│       └── page.tsx
+├── components/
+│   └── home/
+│       ├── HomePage.tsx
+│       ├── Navbar.tsx
+│       ├── Hero.tsx
+│       ├── HowItWorks.tsx
+│       ├── WhyUs.tsx
+│       ├── About.tsx
+│       ├── Contact.tsx
+│       └── Footer.tsx
+├── data/
+│   └── translations.ts
+├── types/
+│   └── index.ts
+└── public/
+    └── logo.svg
+```
+
+## Brand Identity
+
+**Brand:** Huurbaken
+
+**Brand Concept:** House + Beacon — representing trust, guidance and a straightforward property-selling experience.
+
+### Color Palette
+
+| Color | Hex |
+|---|---|
+| Forest Green | `#203B32` |
+| Warm Ivory | `#F7F6F1` |
+| Muted Sage | `#EAECE5` |
+| Antique Gold | `#B28A52` |
+| Deep Charcoal | `#192E27` |
+
+### Typography
+
+- Primary Font: Geist Sans
+- Secondary Font: Geist Mono
+
+### Brand Assets
+
+- Logo: `public/logo.svg`
+- Favicon: `app/icon.svg`
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Fatema-Akther/huurbaken.git
+```
+
+Navigate to the project:
+
+```bash
+cd huurbaken
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Production Build
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Contact Form
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The property inquiry form uses Formspree to process submissions.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Features include:
 
-## Deploy on Vercel
+- Required field validation
+- Email validation
+- Property information collection
+- Privacy consent checkbox
+- Loading, success and error states
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Language Support
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The website supports:
+
+- English (EN)
+- Dutch (NL)
+
+Both the main website and Privacy Policy support language switching.
+
+## Deployment
+
+The project is designed for deployment on Vercel.
+
+Live deployment URL: To be added after deployment.
+
+## Project Purpose
+
+This project was developed as a 24-hour technical challenge to demonstrate frontend development, component architecture, bilingual UX, responsive design, form integration, branding and deployment skills.
+
+---
+
+**Developed by Fatema Akther**
+
+Senior Web Developer — AI-Native Builder Challenge
+
+Marstark
